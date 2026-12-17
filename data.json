@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nama_barang": "Gelas Plastik Cup 16oz",
+        "kategori": "Kemasan",
+        "jumlah_stok": 15,
+        "batas_minimum": 25,
+        "diperbarui_pada": "2026-12-17 01:29:23"
+    },
+    {
+        "id": 2,
+        "nama_barang": "Gula Pasir",
+        "kategori": "Bahan Baku",
+        "jumlah_stok": 8,
+        "batas_minimum": 5,
+        "diperbarui_pada": "2026-12-17 01:29:23"
+    },
+    {
+        "id": 3,
+        "nama_barang": "Kopi Bubuk Robusta",
+        "kategori": "Bahan Baku",
+        "jumlah_stok": 5,
+        "batas_minimum": 5,
+        "diperbarui_pada": "2026-12-17 01:29:23"
+    },
+    {
+        "id": 4,
+        "nama_barang": "Sabun Cuci Piring",
+        "kategori": "Perlengkapan Kos",
+        "jumlah_stok": 2,
+        "batas_minimum": 4,
+        "diperbarui_pada": "2026-12-17 01:29:23"
+    },
+    {
+        "id": 5,
+        "nama_barang": "Air Galon Isi Ulang",
+        "kategori": "Perlengkapan Kos",
+        "jumlah_stok": 6,
+        "batas_minimum": 2,
+        "diperbarui_pada": "2026-12-17 01:29:23"
+    },
+    {
+        "id": 6,
+        "nama_barang": "Tisu Gulung",
+        "kategori": "Perlengkapan Kos",
+        "jumlah_stok": 3,
+        "batas_minimum": 3,
+        "diperbarui_pada": "2026-12-17 01:29:23"
+    }
+]

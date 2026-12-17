@@ -1,0 +1,13 @@
+# StokAman - lindungi berkas data dari unduhan langsung lewat browser.
+# Aktif di server Apache (termasuk InfinityFree). Aplikasi tetap dapat membaca
+# dan menulis data.json dari sisi PHP karena akses ini bukan akses HTTP.
+
+<Files "data.json">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</Files>
